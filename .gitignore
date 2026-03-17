@@ -1,0 +1,9 @@
+# Byte-compiled
+__pycache__/
+*.py[cod]
+
+# Virtual environment
+.venv/
+
+# Secrets — do NOT push to public repos
+.streamlit/secrets.toml
